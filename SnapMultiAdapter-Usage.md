@@ -1,4 +1,4 @@
-# `SnapAdapter` Usage
+# `SnapMultiAdapter` Usage
 
 #### Usage
 
