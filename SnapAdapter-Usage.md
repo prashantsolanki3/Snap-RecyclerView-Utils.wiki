@@ -6,7 +6,7 @@
 
 * Thats All. Now just initiate the `SnapAdapter` and set it to `RecyclerView`.
 
-```
+```Java
 adapter = new SnapAdapter<>(this, //Content
                 SimpleProduct.class, //Model Class
                 R.layout.item_social_button, // Item Layout Id
