@@ -11,7 +11,7 @@ Override `loadMore` and `onScrolled`.
 * `loadMore`: is called when the threshold limit is reached. It's used to load data to the adapter.
 *  `onScrolled` is the simple `OnScrollListener` method. You it as you please.
 
-```
+```Java
 multiAdapter.setEndlessLoader(recyclerView, 5, new EndlessLoader() {
             Handler handler = new Handler();
 
