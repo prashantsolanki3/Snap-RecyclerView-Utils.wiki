@@ -2,13 +2,9 @@
 
 #### Usage
 
-* **Create multiple `ViewHolder`.**
+* [**Create multiple `ViewHolder`.**](https://github.com/prashantsolanki3/Snap-RecyclerView-Utils/wiki/Create-ViewHolder)
 
-Creating a ViewHolder is explained [here](https://github.com/prashantsolanki3/Snap-RecyclerView-Utils/wiki/SnapAdapter-Usage#usage).
-
-* Most of the work is done!
-
-Just Initiate a `SnapMultiAdapter` and set it to `RecyclerView`. 
+* Now just initiate a `SnapMultiAdapter` and set it to `RecyclerView`. 
 `SnapMultiAdapter` takes ArrayList of `SnapLayoutWrapper`.
 
 ```
