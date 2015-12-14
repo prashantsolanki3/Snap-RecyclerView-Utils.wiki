@@ -1,8 +1,11 @@
-# SnapAdapter Usage
+# `SnapAdapter` Usage
 
 #### Usage
 
-* Create a ViewHolder.
+* **Create a `ViewHolder`.**
+
+Your `ViewHolder` should extend `SnapViewHolder`. Constructor and 3 of it's methods should be overridden.
+
 
 ```
 public class ViewHolderProduct extends SnapViewHolder<SimpleProduct> { 
@@ -44,7 +47,7 @@ public class ViewHolderProduct extends SnapViewHolder<SimpleProduct> {
 } 
 ```
 
-* Thats All. Now just initiate the SnapAdapter and set it to RecyclerView.
+* Thats All. Now just initiate the `SnapAdapter` and set it to `RecyclerView`.
 
 ```
 adapter = new SnapAdapter<>(this, //Content
@@ -57,4 +60,4 @@ recyclerView.setAdapter(adapter);
 adapter.add(data); // Add recyclerView Items.
 ```
 
-## TADA! Your RecyclerView is Ready!
+## TADA! Your `RecyclerView` is Ready!
