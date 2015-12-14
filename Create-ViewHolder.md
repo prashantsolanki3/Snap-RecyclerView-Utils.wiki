@@ -6,7 +6,7 @@
 Your `ViewHolder` should extend `SnapViewHolder`. Constructor and 3 of it's methods should be overridden.
 
 
-```
+```Java
 public class ViewHolderProduct extends SnapViewHolder<SimpleProduct> { 
  
     final TextView title;
