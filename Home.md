@@ -4,7 +4,7 @@
 
 Simple Library to create RecyclerView Adapters and Viewholder in a snap.
 
-### Features
+## Features
 
 * Simple RecyclerView Adapter
 * Multiple Layouts RecyclerView Adapter
@@ -30,11 +30,11 @@ Add the dependency to your module's `build.gradle` file:
 ```Gradle
 dependencies {
 	...
-    compile 'com.github.prashantsolanki3:Snap-RecyclerView-Utils:v1.2'
+    compile 'com.github.prashantsolanki3:Snap-RecyclerView-Utils:v1.5'
 }
 ```
 
-### Usage
+## Usage
 
 * [Creating ViewHolder](https://github.com/prashantsolanki3/Snap-RecyclerView-Utils/wiki/Create-ViewHolder)
 * [Simple RecyclerView Adapter](https://github.com/prashantsolanki3/Snap-RecyclerView-Utils/wiki/SnapAdapter-Usage)
