@@ -45,3 +45,8 @@ public class ViewHolderProduct extends SnapViewHolder<SimpleProduct> {
     } 
 } 
 ```
+
+`ViewHolder` is done you may now continue to initialize the Adapter.
+
+* [Simple SnapAdapter Usage.](https://github.com/prashantsolanki3/Snap-RecyclerView-Utils/wiki/SnapAdapter-Usage)
+* [Multiple Layouts SnapMultiAdapter Usage.](https://github.com/prashantsolanki3/Snap-RecyclerView-Utils/wiki/SnapMultiAdapter-Usage)
