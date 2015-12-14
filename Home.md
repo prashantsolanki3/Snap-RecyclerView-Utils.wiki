@@ -10,6 +10,30 @@ Simple Library to create RecyclerView Adapters and Viewholder in a snap.
 * Multiple Layouts RecyclerView Adapter
 * Endless Loader
 
+## Add to your project
+
+[![Release](https://img.shields.io/github/release/prashantsolanki3/Snap-RecyclerView-Utils.svg?label=jitpack)](https://jitpack.io/#prashantsolanki3/Snap-RecyclerView-Utils)
+
+Add JitPack to repositories in your project's root `build.gradle` file:
+
+```Gradle
+allprojects {
+	repositories {
+		...
+		maven { url "https://jitpack.io" }
+	}
+}
+```
+
+Add the dependency to your module's `build.gradle` file:
+
+```Gradle
+dependencies {
+	...
+    compile 'com.github.prashantsolanki3:Snap-RecyclerView-Utils:v1.2'
+}
+```
+
 ### Usage
 
 * [Creating ViewHolder](https://github.com/prashantsolanki3/Snap-RecyclerView-Utils/wiki/Create-ViewHolder)
