@@ -1,5 +1,6 @@
 ### Alternate Layout Support
 
+##### Setup
 * Place an Empty `Layout` in your Xml. Just Below the RecyclerView.
 
 **Note:** Alternate Layout will now work if the Parent is Linear Layout. Use Relative of Frame Layout.
@@ -26,11 +27,16 @@
 
 * Now add this `alternativeView` to your adapter `adapter.setAlternateView((FrameLayout)findViewById(R.id.alternateView));`.
 
+##### Show Layout
 * Now you can Inflate any View in this layout by calling `adapter.showAlternateLayout(View or LayoutId);`. Pass the View to be inflated or the Layout Id.
 
-**Note: ** Check that you have set the RecyclerView in the adapter by calling `setRecyclerView` or in the Adapter's Constructor.
+**Note:** Check that you have set the RecyclerView in the adapter by calling `setRecyclerView` or in the Adapter's Constructor.
 
 * To get the View from Layout Id use `adapter.getViewFromId( LayoutId )`.
+
+##### Hide Alternate Layout
+
+* Simply call `adapter.hideAlternativeLayout();`
 
 #### Setting listeners to alternate views.
 
