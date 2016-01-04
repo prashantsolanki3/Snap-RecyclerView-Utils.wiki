@@ -3,7 +3,7 @@
 ##### Setup
 * Place an Empty `Layout` in your Xml. Just Below the RecyclerView.
 
-**Note:** Alternate Layout will now work if the Parent is Linear Layout. Use Relative of Frame Layout.
+**Note:** Alternate Layout will **NOT** work if the Parent `RecyclerView` or Alternate View is `LinearLayout`. Use `RelativeLayout` or `FrameLayout`.
 
 ```
 <FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
