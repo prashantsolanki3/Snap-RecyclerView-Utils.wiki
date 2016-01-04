@@ -28,6 +28,8 @@
 
 * Now you can Inflate any View in this layout by calling `adapter.showAlternateLayout(View or LayoutId);`. Pass the View to be inflated or the Layout Id.
 
+**Note: ** Check that you have set the RecyclerView in the adapter by calling `setRecyclerView` or in the Adapter's Constructor.
+
 * To get the View from Layout Id use `adapter.getViewFromId( LayoutId )`.
 
 #### Setting listeners to alternate views.
