@@ -1,0 +1,31 @@
+### Alternate Layout Support
+
+* Place an Empty `Layout` in your Xml. Just Below the RecyclerView.
+
+**Note:** Alternate Layout will now work if the Parent is Linear Layout. Use Relative of Frame Layout.
+
+```
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <android.support.v7.widget.RecyclerView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:id="@+id/recycler" />
+
+    <FrameLayout
+        android:id="@+id/alternateView"
+        android:visibility="gone"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent" />
+</FrameLayout>
+```
+
+* Now add this `alternativeView` to your adapter `adapter.setAlternateView((FrameLayout)findViewById(R.id.alternateView));`.
+
+* Now you can Inflate any View in this layout by calling `adapter.showAlternateLayout(View or LayoutId);`. Pass the View to be inflated or the Layout Id.
+* To get the View from Layout Id use `adapter.getViewFromId( LayoutId )`.
+
