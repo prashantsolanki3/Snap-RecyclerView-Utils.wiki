@@ -27,5 +27,23 @@
 * Now add this `alternativeView` to your adapter `adapter.setAlternateView((FrameLayout)findViewById(R.id.alternateView));`.
 
 * Now you can Inflate any View in this layout by calling `adapter.showAlternateLayout(View or LayoutId);`. Pass the View to be inflated or the Layout Id.
+
 * To get the View from Layout Id use `adapter.getViewFromId( LayoutId )`.
+
+#### Setting listeners to alternate views.
+
+```Java
+       adapter.setAlternateView((FrameLayout) findViewById(R.id.alternateView));
+
+        View empty = adapter.getViewFromId(R.layout.alter_empty);
+        TextView textView = (TextView) empty.findViewById(R.id.alter_tv);
+        textView.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(final View v) {
+               // Handle Clicks here
+            }
+        });
+
+        adapter.setEmptyView(empty);
+```
 
