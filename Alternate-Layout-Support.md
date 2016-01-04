@@ -44,6 +44,7 @@
             }
         });
 
-        adapter.setEmptyView(empty);
+        adapter.showAlternateLayout(empty);
 ```
 
+* [Empty RecyclerView Layout](https://github.com/prashantsolanki3/Snap-RecyclerView-Utils/wiki/Empty-RecyclerView-Layout)
