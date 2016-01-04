@@ -1,7 +1,7 @@
 ### Alternate Layout Support
 
 ##### Setup
-* Place an Empty `Layout` in your Xml. Just Below the RecyclerView.
+* Place an Empty `FrameLayout` in your Xml. Just Below the RecyclerView. This will act as the container to your alternate views.
 
 **Note:** Alternate Layout will **NOT** work if the Parent `RecyclerView` or Alternate View is `LinearLayout`. Use `RelativeLayout` or `FrameLayout`.
 
